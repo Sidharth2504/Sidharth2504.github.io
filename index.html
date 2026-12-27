@@ -39,20 +39,22 @@ h2 em{font-style:italic;font-weight:400;color:var(--green)}
 .row h3{font-family:Fraunces,serif;font-size:25px;font-weight:600;margin:0;letter-spacing:-.01em}
 .row p{margin:0;color:var(--muted);max-width:520px}
 .row:hover h3{color:var(--green)}
-.demo-sec{background:#14231a;color:#eef2ec;border-radius:28px;padding:56px}
-.demo-sec h2{color:#fff}.demo-sec .sec-head p{color:#a9b8ab}
+.demo-sec{background:#f1ebdd;color:var(--ink);border:1px solid var(--line);border-radius:28px;padding:56px}
+.demo-sec .sec-head p{color:var(--muted)}
 .demo-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-.phone{background:#0b141a;border-radius:24px;padding:22px;max-width:380px}
-.phone .head{font-weight:600;border-bottom:1px solid #233138;padding-bottom:12px;margin-bottom:14px;font-size:15px}
-.msg{background:#005c4b;border-radius:12px 12px 4px 12px;padding:10px 14px;margin:10px 0 10px 44px;font-size:14.5px;line-height:1.5}
-.msg.in{background:#1f2c34;margin:10px 44px 10px 0;border-radius:12px 12px 12px 4px}
-.msg small{display:block;opacity:.6;text-align:right;font-size:11px;margin-top:4px}
+.phone{background:#efeae2;border:1px solid #ddd5c7;border-radius:24px;padding:0 18px 18px;max-width:380px;box-shadow:0 18px 40px rgba(25,23,19,.08);overflow:hidden}
+.phone .head{font-weight:600;background:#fff;margin:0 -18px 14px;padding:14px 18px;border-bottom:1px solid #e3ddd0;font-size:15px;color:var(--ink)}
+.phone .head small{display:block;font-weight:400;color:#667781;font-size:12px;margin-top:1px}
+.day{display:block;width:max-content;margin:14px auto 4px;background:#fff;color:#54656f;font-size:11.5px;font-weight:600;padding:4px 12px;border-radius:8px;box-shadow:0 1px 2px rgba(25,23,19,.12)}
+.msg{background:#d9fdd3;color:#111b21;border-radius:12px 12px 4px 12px;padding:10px 14px;margin:10px 0 10px 44px;font-size:14.5px;line-height:1.5;box-shadow:0 1px 2px rgba(25,23,19,.1)}
+.msg.in{background:#fff;margin:10px 44px 10px 0;border-radius:12px 12px 12px 4px}
+.msg small{display:block;color:#667781;text-align:right;font-size:11px;margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
-th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#a9b8ab;padding:0 12px 12px 0;border-bottom:1px solid #2c4033}
-td{padding:15px 12px 15px 0;border-bottom:1px solid #24362a}
+th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 12px 12px 0;border-bottom:1px solid var(--line)}
+td{padding:15px 12px 15px 0;border-bottom:1px solid var(--line)}
 .pill{font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;white-space:nowrap}
-.ok{background:#173d27;color:#8fd6a8}.due{background:#3d2f14;color:#f2c979}.wait{background:#1c3049;color:#9cc2ee}
-.note{font-size:14px;color:var(--muted)}.demo-sec .note{color:#a9b8ab;margin-top:20px}
+.ok{background:#dcf2e3;color:#14532d}.due{background:#fbeed3;color:#7a5410}.wait{background:#e1ecfb;color:#1d4e89}
+.note{font-size:14px;color:var(--muted)}.demo-sec .note{color:var(--muted);margin-top:20px}
 .work{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .work article{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px}
 .work h3{font-family:Fraunces,serif;font-size:22px;font-weight:600;margin:0 0 10px}
@@ -101,14 +103,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;display:flex;justify
 </div></section>
 
 <section id="demo"><div class="demo-sec">
-<div class="sec-head"><h2>Aisa <em style="color:#8fd6a8">dikhega</em> aapka system</h2><p>Neeche dummy data hai, sirf samjhane ke liye. Asli system aapke institute ke naam aur number ke saath banta hai.</p></div>
+<div class="sec-head"><h2>Aisa <em>dikhega</em> aapka system</h2><p>Neeche dummy data hai, sirf samjhane ke liye. Asli system aapke institute ke naam aur number ke saath banta hai.</p></div>
 <div class="demo-grid">
-<div class="phone"><div class="head">ABC Academy</div>
-<div class="msg in">Namaste, Class 10 Maths ki fees jaanni hai<small>10:02 AM</small></div>
-<div class="msg">Namaste Rahul ji, Class 10 Maths batch sham 5 baje chalta hai. Kal free demo book kar dun?<small>10:02 AM ✓✓</small></div>
-<div class="msg in">Haan, kal 5 baje theek hai<small>10:03 AM</small></div>
-<div class="msg">Done. Kal sham 5 baje demo book ho gaya, reminder bhej dunga.<small>10:03 AM ✓✓</small></div>
-<div class="msg">Reminder: aaj sham 5 baje aapki free demo class hai. Kuch change ho to yahi reply kar dein.<small>Next day, 9:00 AM ✓✓</small></div></div>
+<div class="phone"><div class="head">ABC Academy<small>online</small></div>
+<div class="msg in">Namaste, mujhe Class 10 Maths ki free demo class leni hai<small>10:02 AM</small></div>
+<div class="msg">Namaste! Kal sham 5 baje Class 10 Maths ki free demo class hai. Kya main aapka naam demo list me add kar dun?<small>10:02 AM ✓✓</small></div>
+<div class="msg in">Haan, mera naam Rahul Sharma hai<small>10:03 AM</small></div>
+<div class="msg">Dhanyavaad Rahul ji. Kal sham 5 baje ki demo class book ho gayi hai — class se pehle reminder bhej denge.<small>10:03 AM ✓✓</small></div>
+<span class="day">Agla din</span>
+<div class="msg">Namaste Rahul ji, yaad dilana tha — aaj sham 5 baje aapki free demo class hai. Samay par pahunch jaiyega. Koi change ho to yahi bata dein.<small>9:00 AM ✓✓</small></div></div>
 <div><table><tr><th>Student</th><th>Course</th><th>Status</th></tr>
 <tr><td>Rahul Sharma</td><td>Class 10 Maths</td><td><span class="pill wait">Demo kal 5 PM</span></td></tr>
 <tr><td>Priya Yadav</td><td>NEET Biology</td><td><span class="pill ok">Admission ho gaya</span></td></tr>
